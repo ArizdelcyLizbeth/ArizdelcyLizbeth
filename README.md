@@ -23,71 +23,69 @@
 
 ### 💻 1. Programming & Markup Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,html,css&size=20" />
-</p>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,c,cs,java&size=20" />
+  <img src="https://skillicons.dev/icons?i=php,html,css&perline=10" height="24" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,c,cs,java&perline=10" height="24" />
 </p>
 
 ### 🌐 2. Frontend Development & Styles
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,next,tailwind,bootstrap,materialui,styledcomponents&size=20" />
+  <img src="https://skillicons.dev/icons?i=react,next,tailwind,bootstrap,materialui,styledcomponents&perline=10" height="24" />
 </p>
 
 ### ⚙️ 3. Backend & APIs
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,django,flask,spring,laravel&size=20" />
+  <img src="https://skillicons.dev/icons?i=nodejs,django,flask,spring,laravel&perline=10" height="24" />
 </p>
 
 ### 🗄️ 4. Databases & Storage
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&size=20" />
-  <img src="https://img.shields.io/badge/MariaDB-E8A2C4?style=for-the-badge&logo=mariadb&logoColor=white" height="20" />
-  <img src="https://img.shields.io/badge/SQL%20Server-D87093?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" height="20" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&perline=10" height="24" />
+  <img src="https://img.shields.io/badge/MariaDB-E8A2C4?style=flat-square&logo=mariadb&logoColor=white" height="20" />
+  <img src="https://img.shields.io/badge/SQL%20Server-D87093?style=flat-square&logo=microsoft-sql-server&logoColor=white" height="20" />
 </p>
 
 ### 🛠️ 5. Version Control & DevOps
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,githubactions&size=20" />
-  <img src="https://img.shields.io/badge/Gitea-B19CD9?style=for-the-badge&logo=gitea&logoColor=white" height="20" />
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,githubactions&perline=10" height="24" />
+  <img src="https://img.shields.io/badge/Gitea-B19CD9?style=flat-square&logo=gitea&logoColor=white" height="20" />
 </p>
 
 ### 🔒 6. Cybersecurity & Networks
 <p align="left">
-  <img src="https://img.shields.io/badge/Cybersecurity-D87093?style=for-the-badge&logo=letsencrypt&logoColor=white" height="20" />
-  <img src="https://img.shields.io/badge/Networks_%26_TCP/IP-E8A2C4?style=for-the-badge&logo=gnome-terminix&logoColor=white" height="20" />
-  <img src="https://img.shields.io/badge/Cisco-B19CD9?style=for-the-badge&logo=cisco&logoColor=white" height="20" />
-  <img src="https://img.shields.io/badge/Endpoint_Security-FFB6C1?style=for-the-badge&logo=securityscorecard&logoColor=white" height="20" />
-  <img src="https://img.shields.io/badge/Network_Defense-C77DFF?style=for-the-badge&logo=awslambda&logoColor=white" height="20" />
-  <img src="https://skillicons.dev/icons?i=wireshark&size=20" />
+  <img src="https://img.shields.io/badge/Cybersecurity-D87093?style=flat-square&logo=letsencrypt&logoColor=white" height="20" />
+  <img src="https://img.shields.io/badge/Networks_%26_TCP/IP-E8A2C4?style=flat-square&logo=gnome-terminix&logoColor=white" height="20" />
+  <img src="https://img.shields.io/badge/Cisco-B19CD9?style=flat-square&logo=cisco&logoColor=white" height="20" />
+  <img src="https://img.shields.io/badge/Endpoint_Security-FFB6C1?style=flat-square&logo=securityscorecard&logoColor=white" height="20" />
+  <img src="https://img.shields.io/badge/Network_Defense-C77DFF?style=flat-square&logo=awslambda&logoColor=white" height="20" />
+  <img src="https://skillicons.dev/icons?i=wireshark&perline=10" height="24" />
 </p>
 
 <p align="left">
   <a href="https://www.credly.com/badges/c6a58089-2090-4235-8766-ee4ad0150792/public_url" target="_blank">
-    <img src="Images/CCST.png" height="95" style="border-radius: 12px;" alt="Cisco CCST Cybersecurity Badge" />
+    <img src="Images/CCST.png" height="64" style="border-radius: 10px;" alt="Cisco CCST Cybersecurity Badge" />
   </a>
 </p>
 
 ### 🎮 7. 3D Modeling, VR & Game Development
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=blender,unity,unreal&size=20" />
+  <img src="https://skillicons.dev/icons?i=blender,unity,unreal&perline=10" height="24" />
 </p>
 
 ### 💻 8. Operating Systems & Environments
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,windows&size=20" />
+  <img src="https://skillicons.dev/icons?i=linux,windows&perline=10" height="24" />
 </p>
 
 ### 🎨 9. UI/UX Design & Prototyping
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=figma&size=20" />
-  <img src="https://img.shields.io/badge/Wireframing-E8A2C4?style=for-the-badge&logo=adobe-xd&logoColor=white" height="20" />
-  <img src="https://img.shields.io/badge/Design_Systems-B19CD9?style=for-the-badge&logo=sketch&logoColor=white" height="20" />
+  <img src="https://skillicons.dev/icons?i=figma&perline=10" height="24" />
+  <img src="https://img.shields.io/badge/Wireframing-E8A2C4?style=flat-square&logo=adobe-xd&logoColor=white" height="20" />
+  <img src="https://img.shields.io/badge/Design_Systems-B19CD9?style=flat-square&logo=sketch&logoColor=white" height="20" />
 </p>
 
 ### 📝 10. Documentation & Academic Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=latex,notion&size=20" />
-  <img src="https://img.shields.io/badge/Markdown-D87093?style=for-the-badge&logo=markdown&logoColor=white" height="20" />
-  <img src="https://img.shields.io/badge/Confluence-E8A2C4?style=for-the-badge&logo=confluence&logoColor=white" height="20" />
+  <img src="https://skillicons.dev/icons?i=latex,notion&perline=10" height="24" />
+  <img src="https://img.shields.io/badge/Markdown-D87093?style=flat-square&logo=markdown&logoColor=white" height="20" />
+  <img src="https://img.shields.io/badge/Confluence-E8A2C4?style=flat-square&logo=confluence&logoColor=white" height="20" />
 </p>
