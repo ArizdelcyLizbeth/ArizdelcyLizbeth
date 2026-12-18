@@ -1,7 +1,8 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=800&pause=1000&size=32&color=FFFFFF&width=650&height=50&lines=Hi+%F0%9F%91%8B%2C+I'm+Arizdelcy+Lizbeth" alt="Typing White" />
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=800&pause=900&size=32&color=FFFFFF&center=true&vCenter=true&width=520&height=52&lines=Hi+I'm+Arizdelcy+Lizbeth" alt="Typing White" />
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="42" height="42" alt="Waving hand" />
   <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=800&pause=1000&size=32&color=E8A2C4&width=650&height=60&lines=Welcome+to+my+digital+universe+%E2%9C%A8" alt="Typing Soft Pink" />
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&pause=1100&repeat=true&size=24&color=E8A2C4&center=true&vCenter=true&width=640&height=46&lines=Welcome+to+my+digital+universe+%E2%9C%A8" alt="Typing Soft Pink" />
 </p>
 
 ## <picture><img src="Images/girlwithlonghair.gif" width="40px"/></picture> **About Me**
@@ -88,4 +89,8 @@
   <img src="https://skillicons.dev/icons?i=latex,notion&perline=10" height="24" />
   <img src="https://img.shields.io/badge/Markdown-D87093?style=flat-square&logo=markdown&logoColor=white" height="20" />
   <img src="https://img.shields.io/badge/Confluence-E8A2C4?style=flat-square&logo=confluence&logoColor=white" height="20" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:E8A2C4,50:B19CD9,100:D87093&height=90&section=footer" width="100%" alt="Footer Wave" />
 </p>
